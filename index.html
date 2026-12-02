@@ -10,6 +10,13 @@
     	s.setAttribute('data-backend-url', 'https://app.securiti.ai');
     	s.setAttribute('data-skip-css', 'false');
     	s.defer = true;
+                s.addEventListener('load', function() {
+                    window.setConsentBannerParams({
+                        overrideBannerLanguage: {
+                            'https://nidhisharma1704.github.io/Code/': 'ar'
+                    }
+                });
+            });
     	var parent_node = document.head || document.body;
     	parent_node.appendChild(s);
     })()
