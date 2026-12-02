@@ -1,26 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <!-- After adding this script, call setConsentBannerParams({uuid: <unique id>}) to set a unique ID for a customer. -->
+
     <script>
-    (function () {
-    	var s = document.createElement('script');
-    	s.src = 'https://cdn-prod.securiti.ai/consent/cookie-consent-sdk-loader.js';
-    	s.setAttribute('data-tenant-uuid', '9c58eae1-9517-4fd3-9797-6a5fbb28e2a3');
-    	s.setAttribute('data-domain-uuid', 'f92fb28a-3868-4941-9d25-8416d53d3ca3');
-    	s.setAttribute('data-backend-url', 'https://app.securiti.ai');
-    	s.setAttribute('data-skip-css', 'false');
-    	s.defer = true;
-                s.addEventListener('load', function() {
-                    window.setConsentBannerParams({
-                        overrideBannerLanguage: {
-                            'https://nidhisharma1704.github.io/Code/': 'ar'
+        (function () {
+            var s = document.createElement('script');
+
+            s.src = 'https://cdn-prod.securiti.ai/consent/cookie-consent-sdk-loader.js';
+
+            s.setAttribute('data-tenant-uuid', '9c58eae1-9517-4fd3-9797-6a5fbb28e2a3');
+            s.setAttribute('data-domain-uuid', 'f92fb28a-3868-4941-9d25-8416d53d3ca3');
+            s.setAttribute('data-backend-url', 'https://app.securiti.ai');
+            s.setAttribute('data-skip-css', 'false');
+            s.defer = true;
+            s.addEventListener('load', function () {
+                window.setConsentBannerParams({
+                    overrideBannerLanguage: {
+                        'https://nidhisharma1704.github.io/Code/': 'ar'
                     }
                 });
             });
-    	var parent_node = document.head || document.body;
-    	parent_node.appendChild(s);
-    })()
+            var parent_node = document.head || document.body;
+            parent_node.appendChild(s);
+        })();
     </script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
